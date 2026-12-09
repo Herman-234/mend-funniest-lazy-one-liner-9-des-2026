@@ -1,0 +1,4 @@
+kit/
+output/
+*.tar.gz
+*.zip
